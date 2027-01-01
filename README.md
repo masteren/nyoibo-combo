@@ -15,11 +15,11 @@ Windows / Mac 用ゲーム『如意棒コンボ！ 妖怪まつり』のイン�
 
 ### Mac 版
 
-1. **[NyoiboCombo_1.0.0_Mac.zip をダウンロード](https://github.com/masteren/nyoibo-combo/releases/download/game/NyoiboCombo_1.0.0_Mac.zip)**（約 469 MB、[予備のリンク](https://masteren.cloud/nyoibo/NyoiboCombo_1.0.0_Mac.zip)）
+1. **[NyoiboCombo_1.2.0_Mac.zip をダウンロード](https://github.com/masteren/nyoibo-combo/releases/download/game/NyoiboCombo_1.2.0_Mac.zip)**（約 392 MB、[予備のリンク](https://masteren.cloud/nyoibo/NyoiboCombo_1.2.0_Mac.zip)）
 2. 展開して「Nyoi 3D」を「アプリケーション」に移し、ダブルクリックします。最初は警告が出るので、いったん閉じます。
 3. 「システム設定」→「プライバシーとセキュリティ」を下へスクロールし、Nyoi 3D の「このまま開く」を押します。この操作は初回だけです。
 
-対応環境：Apple シリコン（M1 以降）、macOS 14 以降。Intel の Mac では動きません。自動更新はありません。
+対応環境：Apple シリコン（M1 以降）、macOS 14 以降。Intel の Mac では動きません。現在のバージョンは 1.2.0 です。1.0.0 をお使いの方は、一度だけ上のリンクからダウンロードし直してください。次の版からは、アプリが更新を自動でお知らせします。
 
 ## English
 
@@ -34,11 +34,11 @@ The file is not code-signed, so Windows may show "Windows protected your PC". If
 
 ### Mac
 
-1. **[Download NyoiboCombo_1.0.0_Mac.zip](https://github.com/masteren/nyoibo-combo/releases/download/game/NyoiboCombo_1.0.0_Mac.zip)** (about 469 MB, [backup link](https://masteren.cloud/nyoibo/NyoiboCombo_1.0.0_Mac.zip))
+1. **[Download NyoiboCombo_1.2.0_Mac.zip](https://github.com/masteren/nyoibo-combo/releases/download/game/NyoiboCombo_1.2.0_Mac.zip)** (about 392 MB, [backup link](https://masteren.cloud/nyoibo/NyoiboCombo_1.2.0_Mac.zip))
 2. Unzip it, move "Nyoi 3D" to Applications and double-click it. macOS shows a warning the first time; close it.
 3. Open System Settings > Privacy & Security, scroll down to Nyoi 3D and click "Open Anyway". You only need to do this once.
 
-Requires Apple silicon (M1 or later) and macOS 14 or later. It does not run on Intel Macs. There are no automatic updates.
+Requires Apple silicon (M1 or later) and macOS 14 or later. It does not run on Intel Macs. The current version is 1.2.0. If you have 1.0.0, download it again once from the link above; from then on the app tells you when an update is available.
 
 ## 中文
 
@@ -53,8 +53,8 @@ Requires Apple silicon (M1 or later) and macOS 14 or later. It does not run on I
 
 ### Mac 版
 
-1. **[下载 NyoiboCombo_1.0.0_Mac.zip](https://github.com/masteren/nyoibo-combo/releases/download/game/NyoiboCombo_1.0.0_Mac.zip)**（约 469 MB，[备用链接](https://masteren.cloud/nyoibo/NyoiboCombo_1.0.0_Mac.zip)）
+1. **[下载 NyoiboCombo_1.2.0_Mac.zip](https://github.com/masteren/nyoibo-combo/releases/download/game/NyoiboCombo_1.2.0_Mac.zip)**（约 392 MB，[备用链接](https://masteren.cloud/nyoibo/NyoiboCombo_1.2.0_Mac.zip)）
 2. 解压后把「Nyoi 3D」拖进「应用程序」，双击打开。第一次会被拦住，先关掉提示。
 3. 到「系统设置」→「隐私与安全性」，往下找到 Nyoi 3D，点「仍要打开」。只有第一次需要这样做。
 
-需要苹果芯片（M1 或更新）和 macOS 14 或更新，Intel 的 Mac 打不开。不会自动更新。
+需要苹果芯片（M1 或更新）和 macOS 14 或更新，Intel 的 Mac 打不开。现在的版本是 1.2.0。装过 1.0.0 的要从上面的链接重新下载一次，以后有新版会自动提示更新。
